@@ -2,6 +2,8 @@
 
 A Codex skill for turning one idea into a handwritten teaching page. It uses loose charcoal handwriting, coloured sketch-pen headings and a simple drawing to walk the reader through a concrete example.
 
+The skill draws inspiration from the hand-drawn whiteboard explanations on the [AsapSCIENCE YouTube channel](https://www.youtube.com/@AsapSCIENCE).
+
 [![Profit but no cash? A timeline shows why a profitable sale can leave a shop short of cash today.](assets/handwriting-reference.png)](assets/handwriting-reference.png) | [![Where did the cash go? Coloured notes show how buying a laptop changes the mix of business assets.](assets/colour-reference.png)](assets/colour-reference.png)
 :---: | :---:
 **Handwriting and spacing** | **Coloured headings and diagrams**
