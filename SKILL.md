@@ -19,6 +19,16 @@ Choose one question the reader cares about. Start with a familiar situation, fol
 
 Draft a short hook and conversational sentences. Let a key word grow into CAPITALS mid-sentence. Use a misconception only when it helps. Give each main paragraph a short, meaningful title. Include the titles in the exact copy and assign each a pen colour. For example, pair red CASH OUT with green EQUIPMENT IN, or use red MYTH and green TRUTH when appropriate. Let the story determine where the drawing belongs.
 
+## Choose a drawing that answers the question
+
+Include the relevant directions below in the image prompt along with the exact connections or values to draw. If neither diagram helps, use a simpler sketch.
+
+**What connects to what?** Draw a small network. Say what each node represents and what a line between two nodes means. Scatter slightly uneven charcoal rings in a loose cluster. Dab their centres with leaf green, watermelon red, turquoise or golden orange. Join related nodes with thin, gently wavering charcoal strokes. Use arrowheads only for directional relationships. To show a contrast, let a tightly connected group fan out to a few sparsely linked nodes. Keep crossings distinct from junctions by marking only actual nodes with circles.
+
+**How much does each group have?** Tuck a compact bar chart beside the paragraph that compares them. Draw two thin charcoal axes with a shared zero baseline. Keep bar widths consistent and heights proportional to the values, even when the outlines wobble. Handwrite the measure and units beside the vertical axis and short category names below the bars. Fill each group with overlapping strokes in its heading colour. For two conditions per group, pair a plain bar with a crosshatched one in the same colour. Add a tiny hand-drawn key showing both patterns.
+
+**Do the connections help explain the comparison?** Nest a small network directly below the chart and reuse the same group colours. For example, a chart might compare how many teammates each person can reach, while the network shows which links make that possible. Keep the numbers consistent with the drawing. Leave out the network if it adds no explanation.
+
 ## Rendering directions to send to the image tool
 
 Include this block in the generation request, followed by the specific drawing and exact page copy. Adapt to explicit user preferences. Keep directions separate from visible words.
@@ -38,6 +48,8 @@ Include this block in the generation request, followed by the specific drawing a
 Give a concrete placement cue tied to the lesson. For example, tuck a tiny crooked outline into the right margin of the opening paragraph, write the two amounts on successive lines with different indents, then use one wavering line to link events over time. Leave out any element that adds no information.
 
 ## Inspect before delivering
+
+- Trace each connection and check what the colours mean. Compare bar heights, values, units and hatching with the source and key. Fix invented links, misleading scales or swapped groups before delivery.
 
 - At thumbnail size, the coloured paragraph titles should be easy to spot among the charcoal sentences. Check that the sketch repeats their colours. If bright panels, balanced blocks or decorative icons dominate, redraw with those removed.
 - At reading size, compare two occurrences of the same letter, the starts and ends of lines, and the ink weight against the sample. If the writing looks like a regular font with texture, redraw with lighter strokes, more varied word spacing and a specific cramped line ending. Adding a scribble alone won't fix uniform writing.
