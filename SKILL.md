@@ -21,6 +21,8 @@ Draft a short hook and conversational sentences. Let a key word grow into CAPITA
 
 ## Choose a drawing that answers the question
 
+For a network, inspect the [coloured nodes and edges](assets/network-reference.png). For bars or a chart with a network underneath, inspect the [paired bars and network](assets/bar-chart-reference.png). Pass the relevant image to the image tool when supported. Use these close-ups for pen strokes, grouping and placement. Keep the full page intact and derive all labels, links and values from the current lesson.
+
 Include the relevant directions below in the image prompt along with the exact connections or values to draw. If neither diagram helps, use a simpler sketch.
 
 **What connects to what?** Draw a small network. Say what each node represents and what a line between two nodes means. Scatter slightly uneven charcoal rings in a loose cluster. Dab their centres with leaf green, watermelon red, turquoise or golden orange. Join related nodes with thin, gently wavering charcoal strokes. Use arrowheads only for directional relationships. To show a contrast, let a tightly connected group fan out to a few sparsely linked nodes. Keep crossings distinct from junctions by marking only actual nodes with circles.

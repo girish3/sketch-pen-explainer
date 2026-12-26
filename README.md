@@ -6,9 +6,15 @@ A Codex skill for turning one idea into a handwritten teaching page. It uses loo
 :---: | :---:
 **Handwriting and spacing** | **Coloured headings and diagrams**
 
+For lessons about connections or comparisons, the skill also uses two detail references from the supplied Nicky Case learning zine excerpts.
+
+[![Small coloured nodes connected by charcoal lines](assets/network-reference.png)](assets/network-reference.png) | [![Paired solid and crosshatched bars above a small network](assets/bar-chart-reference.png)](assets/bar-chart-reference.png)
+:---: | :---:
+**Nodes and edges** | **Grouped bars and a network**
+
 ## Install in Codex
 
-Clone the repository into your personal skills directory. This keeps both reference images alongside [SKILL.md](SKILL.md).
+Clone the repository into your personal skills directory. This keeps all four reference images alongside [SKILL.md](SKILL.md).
 
 ```sh
 git clone https://github.com/girish3/sketch-pen-explainer.git "${CODEX_HOME:-$HOME/.codex}/skills/sketch-pen-explainer"
@@ -26,9 +32,9 @@ For a different subject, try a question that a sketch can answer.
 
 ## Use in ChatGPT
 
-Attach [SKILL.md](SKILL.md), the [handwriting sample](assets/handwriting-reference.png) and the [colour sample](assets/colour-reference.png) to the same chat. Then ask for the page in plain language.
+Attach [SKILL.md](SKILL.md), the [handwriting sample](assets/handwriting-reference.png) and the [colour sample](assets/colour-reference.png) to the same chat. For a diagram, also attach the relevant detail reference above. Then ask for the page in plain language.
 
-> Follow the attached skill and use both images as style references. Draw a one-page explanation of why the Moon changes shape for a curious ten-year-old.
+> Follow the attached skill and use the attached images as style references. Draw a one-page explanation of why the Moon changes shape for a curious ten-year-old.
 
 The Markdown also works on its own. Including the images helps preserve the uneven lettering and colour choices across chats. If image generation is unavailable, the skill produces a drawing brief.
 
